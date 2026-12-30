@@ -1,0 +1,45 @@
+# This is a sample command please replace with correct command
+
+#url: jdbc:oracle:thin:@172.20.10.66:1521:sdudb2
+#spring:
+  #datasource:
+  #  url: jdbc:mysql://172.20.10.20:3306/s_details?zeroDateTimeBehavior=convertToNull
+   # username: root
+   # password: freaks
+    #driver-class-name: com.mysql.cj.jdbc.Driver
+  #jpa:
+   # hibernate:
+      #ddl-auto: update
+#eurek:
+  #client:
+    #enabled: false
+
+  spring:
+#    datasource:
+#      url: jdbc:mysql://172.20.10.10:3306/cus_perspective_uat?zeroDateTimeBehavior=convertToNull
+#
+#      username: perspective
+#      password: Pe@1234
+#      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    datasource:
+      url: jdbc:mysql://localhost:3306/cus_perspective_uat?zeroDateTimeBehavior=convertToNull
+
+      username: root
+      password: 1234
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+
+
+    jpa:
+          properties.hibernate.dialect: org.hibernate.dialect.MySQL5Dialect
+         # show-sql: true
+          generate-ddl: true
+          hibernate.ddl-auto: update
+          properties.hibernate.enable_lazy_load_no_trans: true
+
+  server:
+        #address: 0.0.0.0
+        port:  8007
+        #port:  8059
+
